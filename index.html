@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Gorjetas</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>💵 Calculadora de Gorjetas</h1>
+        
+        <div class="input-group">
+            <label>💰 Valor da Conta</label>
+            <div class="input-wrapper">
+                <span class="currency-symbol">R$</span>
+                <input type="number" id="billAmount" placeholder="0,00" step="0.01" min="0" />
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>💯 Porcentagem da Gorjeta</label>
+            <div class="tip-buttons">
+                <button class="tip-btn" data-value="10">10%</button>
+                <button class="tip-btn active" data-value="15">15%</button>
+                <button class="tip-btn" data-value="20">20%</button>
+                <button class="tip-btn" data-value="25">25%</button>
+            </div>
+            <div class="custom-tip">
+                <label>Personalizado</label>
+                <input type="number" id="customTip" placeholder="Digite a %" min="0" max="100" />
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>👥 Número de Pessoas</label>
+            <div class="people-control">
+                <button id="decreasePeople">−</button>
+                <span id="peopleCount">1</span>
+                <button id="increasePeople">+</button>
+            </div>
+        </div>
+
+        <div class="results">
+            <div class="result-item">
+                <span class="result-label">Gorjeta por Pessoa</span>
+                <span class="result-value" id="tipPerPerson">R$ 0,00</span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Total por Pessoa</span>
+                <span class="result-value" id="totalPerPerson">R$ 0,00</span>
+            </div>
+            <div class="result-item highlight">
+                <span class="result-label">Total da Conta + Gorjeta</span>
+                <span class="result-value" id="totalBill">R$ 0,00</span>
+            </div>
+        </div>
+
+        <button id="resetBtn" class="btn-reset">🔄 Limpar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
